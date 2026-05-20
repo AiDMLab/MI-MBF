@@ -1,0 +1,4 @@
+analysis,reported_metric,reported_value
+Logistic regression using MI-MBF core genes,AUC,0.997
+Overall manuscript conclusion,AUC range,above 0.97
+Integrated gene-microbe-immune biomarker panel,average recall,0.96

@@ -1,0 +1,2 @@
+analysis,soft_threshold_beta,scale_free_r2,module_count,target_module,hub_gene_count,hub_gene_criteria,example_hub_genes
+WGCNA hub gene analysis,10,0.88,7,grey,31,"|GS| > 0.5 and |MM| > 0.5","TP53; SLC3A2"

@@ -1,0 +1,11 @@
+cell_type,p_value,q_value_adjusted_fdr,tumor_minus_normal_over_tumor_percent,direction_in_tumor
+T cells regulatory (Tregs),7.53E-09,1.58E-07,59.87,increased
+Mast cells resting,9.68E-08,6.77E-07,67.90,increased
+Monocytes,8.77E-08,6.77E-07,-150.07,decreased
+Macrophages M2,3.47E-07,1.51E-06,-47.82,decreased
+Neutrophils,4.57E-06,1.37E-05,-363.69,decreased
+Plasma cells,3.98E-06,1.37E-05,-142.38,decreased
+T cells gamma delta,4.79E-05,1.26E-04,-378.59,decreased
+Dendritic cells resting,1.76E-04,4.11E-04,99.36,increased
+Macrophages M0,5.19E-04,1.09E-03,44.39,increased
+Macrophages M1,1.10E-02,2.10E-02,-27.29,decreased

@@ -1,0 +1,5 @@
+feature_input_type,recall_1,recall_2,recall_3,average_recall
+Gene-Microbe,0.91,0.92,0.91,0.91
+Gene-Immune Cell,0.94,0.93,0.93,0.93
+Microbe-Immune Cell,0.80,0.84,0.80,0.81
+Gene-Microbe-Immune Cell,0.95,0.96,0.96,0.96
